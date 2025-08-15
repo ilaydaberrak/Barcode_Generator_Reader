@@ -1,0 +1,5 @@
+C:\Users\ASUS\Desktop\Barcode_Generator_Reader\obj\Debug\net9.0\Barcode_Generator_Reader.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\Barcode_Generator_Reader\obj\Debug\net9.0\Barcode_Generator_Reader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\Barcode_Generator_Reader\obj\Debug\net9.0\Barcode_Generator_Reader.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\Barcode_Generator_Reader\obj\Debug\net9.0\Barcode_Generator_Reader.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\Barcode_Generator_Reader\obj\Debug\net9.0\Barcode_Generator_Reader.csproj.CoreCompileInputs.cache
